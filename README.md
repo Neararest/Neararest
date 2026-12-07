@@ -4,9 +4,9 @@
 <tr>
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · neararest</sub></p>
-<h1>Kin Oh</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
+<h1>Alpharomeo</h1>
+<h2>Data Scientist</h2>
+<p>-</p>
 <p><strong>● Building and sharing work in public</strong></p>
 
 <p><a href="https://github.com/neararest">GitHub</a></p>
